@@ -56,7 +56,7 @@
   },
   "devDependencies": {
     "husky": "^9.1.7",
-    "markdownlint-cli": "^0.50.0"
+    "markdownlint-cli": "^0.50.1"
   },
   "overrides": {
     "minimatch": "^11.0.8",
